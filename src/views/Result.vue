@@ -112,6 +112,7 @@
           <div class="right-map">
             <a-card id="map" title="📍 景点地图" :bordered="false" class="map-card">
               <div id="amap-container" style="width: 100%; height: 100%"></div>
+<!--              <div id="amap-container" style="width: 100%; height: 500px;"></div>-->
             </a-card>
           </div>
         </div>
